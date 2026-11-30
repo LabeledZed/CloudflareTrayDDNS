@@ -7,7 +7,7 @@ It runs in the background, outputs its logs to `debug.log`, and can be configure
 - Dynamically retrieves DNS record IDs from Cloudflare, removing manual setup requirements.
 - Updates multiple DNS records based on configuration.
 - Supports enabling or disabling Cloudflare Proxy (`proxied` option) for each record.
-- Runs continuously, checking for IP changes at regular intervals.
+- Runs continuously, checking for IP changes every 10 minutes.
 - Includes a simple configuration window accessible from the system tray icon to add, edit, or remove records.
 
 ## Requirements
