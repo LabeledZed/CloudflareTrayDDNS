@@ -20,8 +20,8 @@ It runs in the background, outputs its logs to `debug.log`, and can be configure
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/cloudflare-dynamic-ip-updater.git
-cd cloudflare-dynamic-ip-updater
+git clone https://github.com/LabeledZed/CloudflareTrayDDNS.git
+cd /d CloudflareTrayDDNS
 ```
 
 ### 2. Install Dependencies
